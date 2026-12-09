@@ -1,0 +1,12 @@
+C:\Users\25237\Documents\deepseek-harness\default-workspace\lab7\src\FarmApp.Core\bin\Release\net8.0\FarmApp.Core.deps.json
+C:\Users\25237\Documents\deepseek-harness\default-workspace\lab7\src\FarmApp.Core\bin\Release\net8.0\FarmApp.Core.dll
+C:\Users\25237\Documents\deepseek-harness\default-workspace\lab7\src\FarmApp.Core\bin\Release\net8.0\FarmApp.Core.pdb
+C:\Users\25237\Documents\deepseek-harness\default-workspace\lab7\src\FarmApp.Core\obj\Release\net8.0\FarmApp.Core.csproj.AssemblyReference.cache
+C:\Users\25237\Documents\deepseek-harness\default-workspace\lab7\src\FarmApp.Core\obj\Release\net8.0\FarmApp.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\25237\Documents\deepseek-harness\default-workspace\lab7\src\FarmApp.Core\obj\Release\net8.0\FarmApp.Core.AssemblyInfoInputs.cache
+C:\Users\25237\Documents\deepseek-harness\default-workspace\lab7\src\FarmApp.Core\obj\Release\net8.0\FarmApp.Core.AssemblyInfo.cs
+C:\Users\25237\Documents\deepseek-harness\default-workspace\lab7\src\FarmApp.Core\obj\Release\net8.0\FarmApp.Core.csproj.CoreCompileInputs.cache
+C:\Users\25237\Documents\deepseek-harness\default-workspace\lab7\src\FarmApp.Core\obj\Release\net8.0\FarmApp.Core.dll
+C:\Users\25237\Documents\deepseek-harness\default-workspace\lab7\src\FarmApp.Core\obj\Release\net8.0\refint\FarmApp.Core.dll
+C:\Users\25237\Documents\deepseek-harness\default-workspace\lab7\src\FarmApp.Core\obj\Release\net8.0\FarmApp.Core.pdb
+C:\Users\25237\Documents\deepseek-harness\default-workspace\lab7\src\FarmApp.Core\obj\Release\net8.0\ref\FarmApp.Core.dll

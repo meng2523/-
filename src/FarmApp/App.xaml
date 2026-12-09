@@ -1,0 +1,5 @@
+<!-- 中文说明：应用程序资源入口：这里只放全局样式；启动逻辑在 App.xaml.cs。 -->
+<Application x:Class="FarmApp.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+</Application>

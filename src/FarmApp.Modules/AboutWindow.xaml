@@ -1,0 +1,21 @@
+<!-- 中文说明：关于窗口布局：版本、数据库、技术栈、作者。 -->
+<Window x:Class="FarmApp.Modules.AboutWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="О программе" Width="520" Height="360"
+        WindowStartupLocation="CenterOwner" Background="#F8FAFC">
+    <Border Margin="26" Padding="22" Background="White" BorderBrush="#D1D5DB" BorderThickness="1">
+        <StackPanel>
+            <TextBlock Text="FARM ERP" FontSize="28" FontWeight="Bold" Foreground="#111827"/>
+            <TextBlock Text="Информационная система фермерского хозяйства"
+                       Foreground="#4B5563" FontSize="13" Margin="0,4,0,18"/>
+            <TextBlock Text="Версия: 1.0" Foreground="#374151" Margin="0,2"/>
+            <TextBlock Text="База данных: MySQL 8.0, farm_enterprise" Foreground="#374151" Margin="0,2"/>
+            <TextBlock Text="Технологии: C# / WPF / .NET 8 / MySqlConnector" Foreground="#374151" Margin="0,2"/>
+            <TextBlock Text="Разработчик: Мэн Синюй, гр. АВТ-412" Foreground="#374151" Margin="0,2"/>
+            <TextBlock Text="Вариант 28. Лабораторная работа №7" Foreground="#374151" Margin="0,2"/>
+            <Button Content="Закрыть" Width="100" Height="28" Margin="0,18,0,0"
+                    HorizontalAlignment="Left" Click="Close_Click"/>
+        </StackPanel>
+    </Border>
+</Window>
