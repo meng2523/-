@@ -1,0 +1,38 @@
+# ============================================================
+# GitHub 忽略规则
+# 只把源代码、数据库脚本、说明文档提交到仓库；
+# 编译产物、Visual Studio 缓存、发布包、压缩包不提交。
+# ============================================================
+
+# .NET / Visual Studio 编译产物
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# 发布/打包产物
+publish/
+dist/
+FARM_ERP_release/
+FARM_ERP_release(1)/
+FARM_ERP_release*/
+*.zip
+
+# 临时文件
+*.log
+*.tmp
+*.bak
+Thumbs.db
+Desktop.ini
+
+# 如果以后把真实数据库密码写进 appsettings.json，
+# 请取消下面这一行的注释，并提交 appsettings.example.json。
+# appsettings.json
+
+# 本地测试数据
+mysql_test_data/
+mysql_test_out.log
+mysql_test_err.log
